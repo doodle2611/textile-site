@@ -1,0 +1,63 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "config"
+    label: "Site Configuration"
+    files:
+      - label: "Site Settings"
+        name: "settings"
+        file: "content/settings.json"
+        fields:
+          - {label: "Company Name", name: "company_name", widget: "string", default: "Global Textile Exports"}
+          - {label: "Tagline", name: "tagline", widget: "string", default: "Your Trusted Partner in Textile Export"}
+          - {label: "Description", name: "description", widget: "text", default: "Connecting global brands with premium textile manufacturers"}
+          
+      - label: "Contact Information"
+        name: "contact"
+        file: "content/contact.json"
+        fields:
+          - {label: "Address Line 1", name: "address_1", widget: "string", default: "123 Textile Avenue"}
+          - {label: "Address Line 2", name: "address_2", widget: "string", default: "Karachi, Pakistan"}
+          - {label: "Email (Main)", name: "email_main", widget: "string", default: "info@globaltextileexports.com"}
+          - {label: "Email (Sales)", name: "email_sales", widget: "string", default: "sales@globaltextileexports.com"}
+          - {label: "Phone 1", name: "phone_1", widget: "string", default: "+92 21 1234 5678"}
+          - {label: "Phone 2", name: "phone_2", widget: "string", default: "+92 300 1234 567"}
+          - {label: "Business Hours", name: "business_hours", widget: "text", default: "Monday - Friday: 9:00 AM - 6:00 PM\nSaturday: 9:00 AM - 2:00 PM"}
+          
+      - label: "About Section"
+        name: "about"
+        file: "content/about.json"
+        fields:
+          - {label: "About Title", name: "title", widget: "string", default: "About Us"}
+          - {label: "About Paragraph 1", name: "paragraph_1", widget: "text"}
+          - {label: "About Paragraph 2", name: "paragraph_2", widget: "text"}
+          - {label: "Clients Count", name: "clients_count", widget: "string", default: "500+"}
+          - {label: "Suppliers Count", name: "suppliers_count", widget: "string", default: "1000+"}
+          - {label: "Countries Count", name: "countries_count", widget: "string", default: "50+"}
+
+  - name: "services"
+    label: "Services"
+    folder: "content/services"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Icon", name: "icon", widget: "string", hint: "Single emoji character"}
+      - {label: "Description", name: "description", widget: "text"}
+      - {label: "Order", name: "order", widget: "number", default: 1}
+
+  - name: "products"
+    label: "Products"
+    folder: "content/products"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Icon", name: "icon", widget: "string", hint: "Single emoji character"}
+      - {label: "Description", name: "description", widget: "text"}
+      - {label: "Order", name: "order", widget: "number", default: 1}
