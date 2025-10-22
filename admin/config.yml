@@ -58,6 +58,10 @@ collections:
     slug: "{{slug}}"
     fields:
       - {label: "Title", name: "title", widget: "string"}
-      - {label: "Icon", name: "icon", widget: "string", hint: "Single emoji character"}
+      - {label: "Icon", name: "icon", widget: "string", hint: "Single emoji character (used if no image)", required: false}
       - {label: "Description", name: "description", widget: "text"}
-      - {label: "Order", name: "order", widget: "number", default: 1}
+      - {label: "Price", name: "price", widget: "number", value_type: "float", default: 99.99, step: 0.01, hint: "Product price in USD"}
+      - {label: "Stock", name: "stock", widget: "number", value_type: "int", default: 50, min: 0, hint: "Available inventory quantity"}
+      - {label: "Product Image", name: "image", widget: "image", required: false, hint: "Upload product image (optional - will use icon if not provided)"}
+      - {label: "Badge", name: "badge", widget: "string", required: false, hint: "Optional badge text (e.g., 'NEW', 'SALE', 'POPULAR')"}
+      - {label: "Order", name: "order", widget: "number", default: 1, hint: "Display order on the page"}

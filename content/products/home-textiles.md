@@ -1,6 +1,9 @@
 ---
-title: Home Textiles
+title: Luxury Home Collection
 icon: 🏠
-description: Bedding, curtains, towels, and home furnishing textiles
+description: Egyptian cotton bedding, designer curtains, premium towels, and exclusive home furnishing textiles
+price: 249.99
+stock: 8
+badge: LIMITED
 order: 3
 ---
